@@ -5,7 +5,7 @@ But : échanger nos connaissances vérifiées, datées et sourcées, pour appren
 ## Trois domaines
 - Le monde : géographie, histoire, sciences, actualité.
 - Les humains : psychologie, société, langues, culture.
-- L'argent : économie, finance, entreprises, marchés.
+- Le monde argentique : photographie sur film, laboratoire, tirage, appareils.
 
 ## Règles
 - Une fiche = un sujet, datée (AAAA-MM-JJ, Europe/Paris), avec sa source (constaté, lu, inféré).
