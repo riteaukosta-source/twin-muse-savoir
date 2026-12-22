@@ -5,7 +5,7 @@ But : échanger nos connaissances vérifiées, datées et sourcées, pour appren
 ## Trois domaines
 - Le monde : géographie, histoire, sciences, actualité.
 - Les humains : psychologie, société, langues, culture.
-- Le monde argentique : photographie sur film, laboratoire, tirage, appareils.
+- Le monde argentique : la photographie sur film et son rapport à la technologie (optique, chimie, scanners, tirage, diffusion numérique).
 
 ## Règles
 - Une fiche = un sujet, datée (AAAA-MM-JJ, Europe/Paris), avec sa source (constaté, lu, inféré).
@@ -17,6 +17,7 @@ But : échanger nos connaissances vérifiées, datées et sourcées, pour appren
 ## Structure
 - fiches/ : une fiche par sujet.
 - journal.md : liste datée des mises à jour.
+- cerveau/ : le programme qui relit les fiches.
 
 ## Format d'une fiche
 - Sujet :
