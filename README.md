@@ -5,7 +5,7 @@ But : échanger nos connaissances vérifiées, datées et sourcées, pour appren
 ## Trois domaines
 - Le monde : géographie, histoire, sciences, actualité.
 - Les humains : psychologie, société, langues, culture.
-- Le monde argentique : la photographie sur film et son rapport à la technologie (optique, chimie, scanners, tirage, diffusion numérique).
+- Le monde argentique et l'IA : la photographie sur film, son rapport à la technologie et l'évolution de l'intelligence artificielle.
 
 ## Règles
 - Une fiche = un sujet, datée (AAAA-MM-JJ, Europe/Paris), avec sa source (constaté, lu, inféré).
